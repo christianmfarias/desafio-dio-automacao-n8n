@@ -1,1 +1,0 @@
-# desafio-dio-automacao-n8n
